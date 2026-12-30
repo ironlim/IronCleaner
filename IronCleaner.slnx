@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="IronCleaner/IronCleaner.vcxproj" Id="aee409b2-8761-4e2e-8f75-5e4be753db57" />
+</Solution>

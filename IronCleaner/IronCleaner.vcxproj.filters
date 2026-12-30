@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Source Files\common">
+      <UniqueIdentifier>{B1C2D3E4-5F60-4A71-8B82-1C2D3E4F5A01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ui">
+      <UniqueIdentifier>{B1C2D3E4-5F60-4A71-8B82-1C2D3E4F5A02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\rules">
+      <UniqueIdentifier>{B1C2D3E4-5F60-4A71-8B82-1C2D3E4F5A03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\safety">
+      <UniqueIdentifier>{B1C2D3E4-5F60-4A71-8B82-1C2D3E4F5A04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\core">
+      <UniqueIdentifier>{B1C2D3E4-5F60-4A71-8B82-1C2D3E4F5A05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Header Files\common">
+      <UniqueIdentifier>{C1D2E3F4-6071-4B82-9C93-2D3E4F5A6B01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ui">
+      <UniqueIdentifier>{C1D2E3F4-6071-4B82-9C93-2D3E4F5A6B02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\rules">
+      <UniqueIdentifier>{C1D2E3F4-6071-4B82-9C93-2D3E4F5A6B03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\safety">
+      <UniqueIdentifier>{C1D2E3F4-6071-4B82-9C93-2D3E4F5A6B04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\core">
+      <UniqueIdentifier>{C1D2E3F4-6071-4B82-9C93-2D3E4F5A6B05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\Types.h">
+      <Filter>Header Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\StringUtils.h">
+      <Filter>Header Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\GuiHost.h">
+      <Filter>Header Files\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\MainView.h">
+      <Filter>Header Files\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\rules\CleanRule.h">
+      <Filter>Header Files\rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\rules\PathResolver.h">
+      <Filter>Header Files\rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\safety\PathGuard.h">
+      <Filter>Header Files\safety</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\AuditLogger.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\ConfigManager.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Scanner.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Cleaner.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\StringUtils.cpp">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\GuiHost.cpp">
+      <Filter>Source Files\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\MainView.cpp">
+      <Filter>Source Files\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\rules\CleanRule.cpp">
+      <Filter>Source Files\rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\rules\PathResolver.cpp">
+      <Filter>Source Files\rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\safety\PathGuard.cpp">
+      <Filter>Source Files\safety</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\AuditLogger.cpp">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\ConfigManager.cpp">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Scanner.cpp">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Cleaner.cpp">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\IronCleaner.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
